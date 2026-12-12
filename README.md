@@ -27,11 +27,11 @@ View counters (hidden until counts grow). Uncomment to display:
 
 ### About
 
-<p align="justify">
+<p align="left">
   I build software to solve problems I actually run into. That habit goes back to childhood, and it's still what pulls me into a new tool or language. Comfortable moving across the stack: backend in Python/Java/Node, frontend in React/Next.js/Astro, and increasingly deep in agentic AI, from prompt engineering to LLM integration with LangChain and LangGraph.
 </p>
 
-<p align="justify">
+<p align="left">
   <i>No problem is unsolvable, just unsolved.</i>
 </p>
 
@@ -40,7 +40,7 @@ View counters (hidden until counts grow). Uncomment to display:
 ### Stack
 
 #### Languages
-<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjRkZGRkZGIiBkPSJNMTI1IDUwYy00LTMyLTI0LTUwLTYyLTUwQzI5IDAgMyAyNCAzIDY0YzAgMzkgMjQgNjQgNjQgNjQgMzIgMCA1NS0xOSA1OC01MEg4N2MtMiAxMS04IDIwLTIwIDIwLTIxIDAtMjQtMTYtMjQtMzMgMC0yMyA4LTM1IDIyLTM1IDEzIDAgMjAgNyAyMiAyMHoiIC8+PC9zdmc+Cg==" alt="C" />
+<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjRkZGRkZGIiBkPSJNMTI1IDUwYy00LTMyLTI0LTUwLTYyLTUwQzI5IDAgMyAyNCAzIDY0YzAgMzkgMjQgNjQgNjQgNjQgMzIgMCA1NS0xOSA1OC01MEg4N2MtMiAxMS04IDIwLTIwIDIwLTIxIDAtMjQtMTYtMjQtMzMgMC0yMyA4LTM1IDIyLTM1IDEzIDAgMjAgNyAyMiAyMHoiIC8+PC9zdmc+Cg==" alt="C" /> <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=white" alt="PHP" />
 
 #### Frontend
 <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Astro-161B22?style=flat-square&logo=astro&logoColor=white" alt="Astro" /> <img src="https://img.shields.io/badge/Bootstrap-161B22?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" /> <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
@@ -65,12 +65,13 @@ View counters (hidden until counts grow). Uncomment to display:
 
 ---
 
-
 ### Activity
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/deba608">
     <img src="https://streak-stats.demolab.com/?user=deba608&theme=dark&hide_border=true&background=0d1117&ring=40c463&fire=40c463&currStreakLabel=40c463" alt="GitHub Streak" height="165" />
+    <!-- Stats card hidden for now:
     <img src="https://github-readme-stats.vercel.app/api?username=deba608&show_icons=true&theme=dark&bg_color=0d1117&title_color=40c463&icon_color=40c463&text_color=c9d1d9&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
+    -->
   </a>
 </p>
