@@ -28,11 +28,7 @@ View counters (hidden until counts grow). Uncomment to display:
 ### About
 
 <p align="justify">
-  Full-stack developer focused on AI and agentic systems. I build complete products, not fragments: React and Next.js on the front, Node/Express or Python on the back, PostgreSQL and Supabase underneath, with LLM tooling and automation wherever they remove real work.
-</p>
-
-<p align="justify">
-  Most of what I ship starts as a problem I ran into. Recent builds include a QR-based print queue with a Windows spooler agent, an IPO allotment desk for NSE/BSE applications, a Redis-cached URL shortener with click analytics, and a Chrome extension that takes YouTube playback to 4x. I also build the community platform for the AWS Student Builder Group at SUIIT.
+  I build software to solve problems I actually run into. That habit goes back to childhood, and it's still what pulls me into a new tool or language. Comfortable moving across the stack: backend in Python/Java/Node, frontend in React/Next.js/Astro, and increasingly deep in agentic AI, from prompt engineering to LLM integration with LangChain and LangGraph.
 </p>
 
 <p align="justify">
@@ -76,6 +72,6 @@ View counters (hidden until counts grow). Uncomment to display:
   <a href="https://github.com/deba608">
     <img src="https://streak-stats.demolab.com/?user=deba608&theme=dark&hide_border=true&background=0d1117&ring=40c463&fire=40c463&currStreakLabel=40c463" alt="GitHub Streak" height="165" />
     <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=deba608&show_icons=true&theme=dark&bg_color=0d1117&title_color=40c463&icon_color=40c463&text_color=c9d1d9&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=deba608&layout=compact&theme=dark&bg_color=0d1117&title_color=40c463&text_color=c9d1d9&hide_border=true&langs_count=8&count_private=true" alt="Top Languages" height="165" />
+
   </a>
 </p>
